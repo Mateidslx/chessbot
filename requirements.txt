@@ -1,0 +1,10 @@
+opencv-python
+mss
+python-chess
+pyautogui
+numpy
+customtkinter
+packaging
+pillow
+selenium
+webdriver-manager

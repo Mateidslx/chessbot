@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Logs
+*.log
+debug_vision.png
+
+# Stockfish (binaries should typically not be committed)
+stockfish/
+*.zip
+*.exe
+
+# Tools
+.dist/
+.qodo/
+.vscode/
+.idea/
+
+# Data
+data/*
+!data/.gitkeep
