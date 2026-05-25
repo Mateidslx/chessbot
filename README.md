@@ -9,6 +9,23 @@ V-Bot Web is a next-generation chess automation framework that uses **Web DOM In
 - **Manual Control:** You can move pieces and interact with the site normally until you activate the bot.
 - **Stealth Movement:** Still uses human-like mouse dragging for execution to maintain account safety.
 
+## 🛠️ Requirements & Stockfish Setup
+
+This bot requires the **Stockfish Chess Engine** to analyze moves.
+
+1.  **Download Stockfish:**
+    *   Go to [Stockfish Download Page](https://stockfishchess.org/download/).
+    *   Download the version for Windows (e.g., "Stockfish 16.1").
+2.  **Installation:**
+    *   Create a folder named `stockfish` at the root of this project.
+    *   Extract the downloaded zip and place the `.exe` file inside.
+3.  **Path Configuration:**
+    *   By default, the bot looks for: `stockfish/stockfish-windows-x86-64-avx2.exe`.
+    *   If your filename is different, update the path in `src/orchestrator.py`:
+        ```python
+        self.engine = ChessEngine(r"stockfish\votre_nom_fichier.exe")
+        ```
+
 ## 🚀 Setup & Launch (Important)
 
 1. **Install Dependencies:**
